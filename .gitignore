@@ -1,4 +1,7 @@
-data/
+# Datasets: our own PCB and label sets are included; MVTec AD is not (licence + size)
+data/*
+!data/arduino_uno_pcb/
+!data/labels/
 data/mvtec/
 media/
 *.db
