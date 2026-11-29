@@ -5,7 +5,12 @@ $ErrorActionPreference = "Stop"
 Set-Location "$PSScriptRoot\backend"
 
 if (-not (Test-Path ".venv")) {
-    python -m venv .venv
+    # Prefer Python 3.11 via the py launcher; newer versions lack wheels for some dependencies
+    if (Get-Command py -ErrorAction SilentlyContinue) {
+        py -3.11 -m venv .venv
+    } else {
+        python -m venv .venv
+    }
 }
 
 & ".\.venv\Scripts\Activate.ps1"
