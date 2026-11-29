@@ -108,96 +108,106 @@ flowchart LR
     linkStyle 8,9,10,11 stroke:#fbbf24,stroke-width:2.2px
 ```
 
-## Setup
+## 🚀 Run it locally
 
-### 1. Data
+### Prerequisites
 
-The PCB and label datasets are included in `data/`. MVTec AD is downloaded separately (see below). Where each one comes from:
+- **Python 3.11** (3.10 and 3.12 also work; 3.13+ is not supported yet by scikit-image and PyTorch)
+- **Node.js 18+**
+- **Windows only, once:** allow PowerShell to run local scripts (needed for `npm` and the run scripts):
 
-| Dataset | Source |
-|---|---|
-| `arduino_uno_pcb/` | Built for this project: a real KiCad-derived Arduino Uno Rev3 top-copper reference, plus 20 synthetic photo-style test boards with ground-truth defect boxes. **Included in this repo.** |
-| `labels/` | Built for this project: 2 label products (herbal tea, organic honey) with phone-style test photos and answer files, plus a separate `unseen/` set used only for final scoring. **Included in this repo.** |
-| `deeppcb/` | Optional public benchmark: [DeepPCB](https://github.com/tangsanli5201/DeepPCB) `PCBData` folder |
-| `mvtec/` | Public: [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad), see below |
+  ```powershell
+  Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+  ```
 
+### 1. Start the backend (terminal 1)
 
-```
-data/
-  arduino_uno_pcb/   reference.png, test_01..20.jpg, test_XX.txt, annotations.csv
-  deeppcb/           DeepPCB's PCBData folder (optional — grading skips it if absent)
-  labels/            herbal_tea/, organic_honey/: reference.png, test_01..20.jpg/.txt, unseen/
-  mvtec/             bottle/, metal_nut/: standard MVTec AD layout (train/good,
-                     test/<defect_type>, ground_truth/<defect_type>) — see below
-```
-
-#### MVTec AD (bottle + metal_nut)
-
-The object/anomaly-mode line (`bottle`, `metal_nut`) trains on the
-[MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) dataset,
-licensed CC BY-NC-SA 4.0 (non-commercial) — it is **not** redistributed here and
-must be downloaded separately:
-
-1. Download `bottle.tar.xz` and `metal_nut.tar.xz` from the MVTec AD site.
-2. Extract each into `data/mvtec/` so you get `data/mvtec/bottle/` and
-   `data/mvtec/metal_nut/` in the layout shown above. `data/mvtec/` is treated as
-   **read-only** by every script here — nothing in this repo writes into it.
-3. From `backend/`, with the venv active, build the calibration/evaluation split
-   and train each product's PatchCore model (memory bank + calibrated
-   thresholds + defect-type classifier, saved to `backend/models/<product_id>/`,
-   also not committed):
-
-   ```powershell
-   python scripts/mvtec_split.py          # writes metrics/mvtec_split.json (fixed seed)
-   python -m app.anomaly_train --product bottle
-   python -m app.anomaly_train --product metal_nut
-   ```
-
-   Each product trains once; CPU-only, a few minutes per product. Once
-   `backend/models/<product_id>/meta.json` exists, that product becomes active
-   automatically (same mechanism as a label product gaining a `reference.png`).
-
-### 2. Backend
+From the project root:
 
 ```powershell
 cd backend
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+py -3.11 -m venv .venv
+cd ..
+.\run_backend.ps1
 ```
 
-Or just run `.\run_backend.ps1` from the repo root, which does the above and starts
-the server.
+The first run installs all dependencies, including PyTorch, so it takes a few minutes. The backend is ready when you see `Application startup complete`.
 
-### 3. Frontend
+### 2. Start the frontend (terminal 2)
+
+From the project root:
 
 ```powershell
+.\run_frontend.ps1
+```
+
+Open **http://localhost:5173**.
+
+### 3. Test it
+
+On the **Inspect** page, click a **Try a sample** button, or upload any image from these folders:
+
+| Line | Test images |
+|---|---|
+| 🟩 PCB | `data/arduino_uno_pcb/test_01.jpg` … `test_20.jpg` |
+| 🏷️ Labels | `data/labels/herbal_tea/test_01.jpg` … `test_20.jpg`, `data/labels/organic_honey/…`, plus each `unseen/` folder |
+| 🍾 Bottle, metal nut | `frontend/public/samples/objects/` (after step 4) |
+
+PCB and labels work straight away.
+
+### 4. Enable bottle and metal nut (one time)
+
+These use PatchCore, trained on [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) (CC BY-NC-SA 4.0, so it is not redistributed here).
+
+1. Download `bottle` and `metal_nut` from the MVTec AD site and extract them to `data/mvtec/bottle/` and `data/mvtec/metal_nut/` (standard layout: `train/good`, `test/<defect_type>`, `ground_truth/<defect_type>`).
+2. From the project root:
+
+   ```powershell
+   cd backend
+   .\.venv\Scripts\python.exe scripts\mvtec_split.py
+   .\.venv\Scripts\python.exe -m app.anomaly_train --product bottle
+   .\.venv\Scripts\python.exe -m app.anomaly_train --product metal_nut
+   cd ..
+   ```
+
+   About 3 minutes per product on CPU. Models are saved to `backend/models/` (not committed).
+3. Restart the backend: press `Ctrl + C` in terminal 1, then run `.\run_backend.ps1` again.
+
+<details>
+<summary><b>macOS / Linux</b></summary>
+
+```bash
+# terminal 1
+cd backend
+python3.11 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+
+# terminal 2
 cd frontend
 npm install
+npm run dev
 ```
 
-Or run `.\run_frontend.ps1` from the repo root.
+For step 4, run the same training commands with `python` from `backend/` while the venv is active.
+</details>
 
-## Running
+### Notes
 
-From the repo root, in two terminals:
-
-```powershell
-.\run_backend.ps1    # uvicorn app.main:app --reload --port 8000
-.\run_frontend.ps1   # npm run dev, port 5173
-```
-
-- Frontend: http://localhost:5173
 - Backend API docs: http://localhost:8000/docs
-- The frontend's Vite dev server proxies `/api` and `/media` to the backend
-  (`frontend/vite.config.ts`), so no CORS setup is needed in development.
-- `frontend/.env` controls `VITE_USE_MOCK`: `true` runs the UI entirely on canned
-  data from `mock/` (no backend needed); `false` (the default) talks to the real
-  API above.
+- The Vite dev server proxies `/api` and `/media` to the backend (`frontend/vite.config.ts`), so no CORS setup is needed.
+- **Mock mode:** create `frontend/.env` containing `VITE_USE_MOCK=true` to run the UI on canned data from `frontend/public/mock/`, with no backend.
+- Inspection results are written to `backend/media/<inspection_id>/`; history is kept in `backend/visionqc.db` (SQLite).
 
-Inspection results (images, crops) are written to `backend/media/<inspection_id>/`
-and served at `/media/...`; history is kept in `backend/visionqc.db` (SQLite), which
-persists across backend restarts.
+### Datasets
+
+| Dataset | Source |
+|---|---|
+| `data/arduino_uno_pcb/` | Built for this project: a real KiCad-derived Arduino Uno Rev3 top-copper reference, plus 20 synthetic photo-style test boards with ground-truth defect boxes. **Included in this repo.** |
+| `data/labels/` | Built for this project: 2 label products (herbal tea, organic honey) with phone-style test photos and answer files, plus a separate `unseen/` set used only for final scoring. **Included in this repo.** |
+| `data/mvtec/` | Public: [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad), download separately (step 4) |
+| `data/deeppcb/` | Optional public benchmark: [DeepPCB](https://github.com/tangsanli5201/DeepPCB) `PCBData` folder |
 
 ## Tests
 
