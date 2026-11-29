@@ -112,12 +112,12 @@ flowchart LR
 
 ### 1. Data
 
-Unzip the datasets into `data/` (not committed, see `.gitignore`). Where each one comes from:
+The PCB and label datasets are included in `data/`. MVTec AD is downloaded separately (see below). Where each one comes from:
 
 | Dataset | Source |
 |---|---|
-| `arduino_uno_pcb/` | Built for this project: a real KiCad-derived Arduino Uno Rev3 top-copper reference, plus 20 synthetic photo-style test boards with ground-truth defect boxes. Available on request. |
-| `labels/` | Built for this project: 2 label products (herbal tea, organic honey) with phone-style test photos and answer files, plus a separate `unseen/` set used only for final scoring. Available on request. |
+| `arduino_uno_pcb/` | Built for this project: a real KiCad-derived Arduino Uno Rev3 top-copper reference, plus 20 synthetic photo-style test boards with ground-truth defect boxes. **Included in this repo.** |
+| `labels/` | Built for this project: 2 label products (herbal tea, organic honey) with phone-style test photos and answer files, plus a separate `unseen/` set used only for final scoring. **Included in this repo.** |
 | `deeppcb/` | Optional public benchmark: [DeepPCB](https://github.com/tangsanli5201/DeepPCB) `PCBData` folder |
 | `mvtec/` | Public: [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad), see below |
 
