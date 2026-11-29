@@ -22,6 +22,14 @@ Upload one image and get back a pass/fail verdict, the defect type and the defec
 
 Around the inspection itself, it works like a real QC station: results are grouped into **lots** with yield %, uncertain defects go to an **operator review queue** (confirm or mark as false alarm), and a **dashboard** shows yield by line and a defect Pareto.
 
+## 📸 Screenshots
+
+<p align="center"><b>PCB: 10 defects found and classified, with exact positions, in under 3 seconds</b><br/><img src="docs/screenshots/1_pcb.png" alt="PCB inspection result" width="100%"/></p>
+
+| Label: smudge and torn corner caught on a tilted photo | Metal nut: scratch found by PatchCore anomaly scoring |
+|---|---|
+| ![Label inspection](docs/screenshots/2_label.png) | ![Metal nut inspection](docs/screenshots/3_metal_nut.png) |
+
 ## 📊 Results
 
 Every number below comes from the grading scripts in this repo, run against labelled test images. Tuning used only part of each set, and the rest is reported as **held-out**.
@@ -38,14 +46,6 @@ Every number below comes from the grading scripts in this repo, run against labe
 | ![PCB per-type F1](backend/eval_out/charts/arduino_uno_per_type_f1.png) | ![PCB robustness](backend/eval_out/charts/arduino_uno_robustness.png) |
 
 **Known limits:** PCB accuracy holds under ±10° rotation and blur (F1 0.83–0.90), but drops under heavy over-exposure (+30% brightness, F1 0.40) and strong JPEG compression (quality 60, F1 0.69). Controlled lighting at the station matters. The full breakdown is in [`backend/eval_out/report.md`](backend/eval_out/report.md).
-
-## 📸 Screenshots
-
-<p align="center"><b>PCB: 10 defects found and classified, with exact positions, in under 3 seconds</b><br/><img src="docs/screenshots/1_pcb.png" alt="PCB inspection result" width="100%"/></p>
-
-| Label: smudge and torn corner caught on a tilted photo | Metal nut: scratch found by PatchCore anomaly scoring |
-|---|---|
-| ![Label inspection](docs/screenshots/2_label.png) | ![Metal nut inspection](docs/screenshots/3_metal_nut.png) |
 
 ## 🏗️ Architecture
 
