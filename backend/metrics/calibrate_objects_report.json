@@ -1,0 +1,36 @@
+{
+  "bottle": {
+    "region_threshold": {
+      "region_threshold": 2.2771,
+      "precision": 0.9354838709677419,
+      "recall": 0.8285714285714286,
+      "f1": 0.8787878787878788,
+      "met_recall_floor": false,
+      "best_recall_achievable": 0.8285714285714286
+    },
+    "type_classifier_cv": {
+      "knn": 0.6363636363636364,
+      "handcrafted": 0.5151515151515151,
+      "combined": 0.6363636363636364
+    },
+    "type_classifier_winner": "knn",
+    "n_labelled_regions": 33
+  },
+  "metal_nut": {
+    "region_threshold": {
+      "region_threshold": 2.3863,
+      "precision": 0.96,
+      "recall": 0.7619047619047619,
+      "f1": 0.8495575221238937,
+      "met_recall_floor": false,
+      "best_recall_achievable": 0.7777777777777778
+    },
+    "type_classifier_cv": {
+      "knn": 0.4827586206896552,
+      "handcrafted": 0.7931034482758621,
+      "combined": 0.896551724137931
+    },
+    "type_classifier_winner": "combined",
+    "n_labelled_regions": 58
+  }
+}

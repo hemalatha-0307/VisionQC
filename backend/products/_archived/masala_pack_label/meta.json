@@ -1,0 +1,12 @@
+{
+  "id": "masala_pack_label",
+  "name": "Masala Pack – front label",
+  "line": "label",
+  "mode": "reference",
+  "px_per_mm": 12,
+  "defect_types": ["missing_ink", "extra_ink"],
+  "thresholds": {
+    "min_area_px": 20
+  },
+  "reference": "reference.png"
+}

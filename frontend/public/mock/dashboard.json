@@ -1,0 +1,24 @@
+{
+  "inspections_today": 73,
+  "yield_by_line": {
+    "pcb": 15.0,
+    "label": 92.0,
+    "object": 88.5
+  },
+  "defect_pareto": [
+    { "type": "open", "count": 14 },
+    { "type": "spurious_copper", "count": 9 },
+    { "type": "mousebite", "count": 7 },
+    { "type": "missing_text", "count": 5 },
+    { "type": "short", "count": 4 },
+    { "type": "bent", "count": 3 },
+    { "type": "pin_hole", "count": 2 },
+    { "type": "stain", "count": 1 }
+  ],
+  "recent": [
+    { "id": "4b1b5b2a-6e0a-4f2a-9a3b-8e2e9f6c1a01", "product": "arduino_uno_pcb", "created_at": "2026-10-11T10:30:00Z", "status": "REJECT", "lot_id": "lot_2026-10-11_pcb_01", "lot_name": "LOT-UNO-001" },
+    { "id": "7c2d9e40-1a3f-4b5c-8d6e-2f7a9b0c1d02", "product": "herbal_tea_label", "created_at": "2026-10-11T11:05:00Z", "status": "REJECT", "lot_id": "lot_2026-10-11_label_01", "lot_name": "LOT-TEA-001" },
+    { "id": "9f1e3a60-5b7c-4d9e-a1f2-3c4d5e6f7a03", "product": "metal_nut", "created_at": "2026-10-11T11:40:00Z", "status": "REJECT", "lot_id": "lot_2026-10-11_object_02", "lot_name": "LOT-NUT-001" },
+    { "id": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c04", "product": "arduino_uno_pcb", "created_at": "2026-10-11T09:15:00Z", "status": "PASS", "lot_id": "lot_2026-10-11_pcb_01", "lot_name": "LOT-UNO-001" }
+  ]
+}

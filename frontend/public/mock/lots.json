@@ -1,0 +1,57 @@
+[
+  {
+    "id": "lot_2026-10-11_pcb_01",
+    "name": "LOT-UNO-001",
+    "product": "arduino_uno_pcb",
+    "created_at": "2026-10-11T09:00:00Z",
+    "total": 20,
+    "passed": 3,
+    "rejected": 17,
+    "errors": 0,
+    "yield_pct": 15.0
+  },
+  {
+    "id": "lot_2026-10-11_label_01",
+    "name": "LOT-TEA-001",
+    "product": "herbal_tea_label",
+    "created_at": "2026-10-11T11:00:00Z",
+    "total": 5,
+    "passed": 3,
+    "rejected": 2,
+    "errors": 0,
+    "yield_pct": 60.0
+  },
+  {
+    "id": "lot_2026-10-11_label_02",
+    "name": "LOT-HON-001",
+    "product": "organic_honey_label",
+    "created_at": "2026-10-11T11:30:00Z",
+    "total": 5,
+    "passed": 3,
+    "rejected": 2,
+    "errors": 0,
+    "yield_pct": 60.0
+  },
+  {
+    "id": "lot_2026-10-11_object_01",
+    "name": "LOT-BOT-001",
+    "product": "bottle",
+    "created_at": "2026-10-11T12:00:00Z",
+    "total": 6,
+    "passed": 3,
+    "rejected": 3,
+    "errors": 0,
+    "yield_pct": 50.0
+  },
+  {
+    "id": "lot_2026-10-11_object_02",
+    "name": "LOT-NUT-001",
+    "product": "metal_nut",
+    "created_at": "2026-10-11T12:15:00Z",
+    "total": 6,
+    "passed": 3,
+    "rejected": 3,
+    "errors": 0,
+    "yield_pct": 50.0
+  }
+]

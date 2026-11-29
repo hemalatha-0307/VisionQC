@@ -1,0 +1,62 @@
+[
+  {
+    "id": "arduino_uno_pcb",
+    "name": "Arduino Uno Rev3 – top copper",
+    "line": "pcb",
+    "mode": "reference",
+    "px_per_mm": 30,
+    "defect_types": ["open", "short", "mousebite", "spur", "spurious_copper", "pin_hole"],
+    "thresholds": { "min_inliers": 40, "min_area_px": 12 },
+    "reference": "reference.png",
+    "model": null,
+    "active": true
+  },
+  {
+    "id": "herbal_tea_label",
+    "name": "Herbal Tea Label",
+    "line": "label",
+    "mode": "reference",
+    "px_per_mm": 12,
+    "defect_types": ["missing_text", "scratch", "torn_corner", "faded_print", "smudge", "stain"],
+    "thresholds": { "min_area_px": 20 },
+    "reference": "reference.png",
+    "model": null,
+    "active": true
+  },
+  {
+    "id": "organic_honey_label",
+    "name": "Organic Honey Label",
+    "line": "label",
+    "mode": "reference",
+    "px_per_mm": 12,
+    "defect_types": ["missing_text", "scratch", "torn_corner", "faded_print", "smudge", "stain"],
+    "thresholds": { "min_area_px": 20 },
+    "reference": "reference.png",
+    "model": null,
+    "active": true
+  },
+  {
+    "id": "bottle",
+    "name": "Bottle – surface anomaly",
+    "line": "object",
+    "mode": "anomaly",
+    "px_per_mm": null,
+    "defect_types": ["broken_large", "broken_small", "contamination", "anomaly"],
+    "thresholds": {},
+    "reference": null,
+    "model": "memory_bank.npy",
+    "active": true
+  },
+  {
+    "id": "metal_nut",
+    "name": "Metal Nut – surface anomaly",
+    "line": "object",
+    "mode": "anomaly",
+    "px_per_mm": null,
+    "defect_types": ["bent", "flip", "color", "scratch", "anomaly"],
+    "thresholds": {},
+    "reference": null,
+    "model": "memory_bank.npy",
+    "active": true
+  }
+]

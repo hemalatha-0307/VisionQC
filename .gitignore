@@ -1,0 +1,13 @@
+data/
+data/mvtec/
+media/
+*.db
+node_modules/
+__pycache__/
+.venv/
+backend/models/
+backend/.cache/
+media_backup_*/
+.pytest_cache/
+.env
+CLAUDE.md

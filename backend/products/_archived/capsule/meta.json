@@ -1,0 +1,11 @@
+{
+  "id": "capsule",
+  "name": "Capsule – surface anomaly",
+  "line": "object",
+  "mode": "anomaly",
+  "defect_types": ["anomaly"],
+  "thresholds": {
+    "anomaly_threshold": 0.5
+  },
+  "model": "model.ckpt"
+}

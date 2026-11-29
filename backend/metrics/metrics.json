@@ -1,0 +1,2699 @@
+{
+  "deeppcb": {
+    "available": false,
+    "note": "DeepPCB not found, skipped",
+    "generated_at": "2026-10-11T17:44:01.039855+00:00"
+  },
+  "arduino_uno": {
+    "overall": {
+      "tp": 115,
+      "fp": 1,
+      "fn": 20,
+      "precision": 0.9914,
+      "recall": 0.8519,
+      "f1": 0.9163
+    },
+    "overall_type_aware": {
+      "tp": 111,
+      "fp": 5,
+      "fn": 24,
+      "precision": 0.9569,
+      "recall": 0.8222,
+      "f1": 0.8845
+    },
+    "per_type": {
+      "open": {
+        "tp": 25,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9615,
+        "recall": 0.9615,
+        "f1": 0.9615
+      },
+      "short": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.7619,
+        "f1": 0.8649
+      },
+      "mousebite": {
+        "tp": 16,
+        "fp": 1,
+        "fn": 7,
+        "precision": 0.9412,
+        "recall": 0.6957,
+        "f1": 0.8
+      },
+      "spur": {
+        "tp": 20,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.9091,
+        "recall": 0.9524,
+        "f1": 0.9302
+      },
+      "spurious_copper": {
+        "tp": 15,
+        "fp": 1,
+        "fn": 6,
+        "precision": 0.9375,
+        "recall": 0.7143,
+        "f1": 0.8108
+      },
+      "pin_hole": {
+        "tp": 19,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.8261,
+        "f1": 0.9048
+      }
+    },
+    "confusion_labels": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "spurious_copper",
+      "pin_hole"
+    ],
+    "confusion_matrix": [
+      [
+        25,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        20,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        19
+      ]
+    ],
+    "board_accuracy": 1.0,
+    "product_match_accuracy": 1.0,
+    "avg_time_ms": 4997.68,
+    "num_boards": 20,
+    "config_used": {
+      "tile_size": 640,
+      "tile_overlap": 64,
+      "match": {
+        "downscale": 0.5,
+        "ratio_test": 0.75,
+        "min_inliers": 40
+      },
+      "compare": {
+        "edge_tolerance_px": 1,
+        "open_kernel": 3,
+        "min_area_px": 12,
+        "box_pad_px": 4
+      },
+      "classify": {
+        "window_pad": 12
+      },
+      "merge_iou": 0.2
+    },
+    "generated_at": "2026-10-13T16:46:19.867109+00:00",
+    "robustness": [
+      {
+        "condition": "rotation_+5deg",
+        "f1": 0.8333
+      },
+      {
+        "condition": "rotation_-5deg",
+        "f1": 0.878
+      },
+      {
+        "condition": "rotation_+10deg",
+        "f1": 0.8506
+      },
+      {
+        "condition": "rotation_-10deg",
+        "f1": 0.8642
+      },
+      {
+        "condition": "brightness_+30pct",
+        "f1": 0.4041
+      },
+      {
+        "condition": "brightness_-30pct",
+        "f1": 0.925
+      },
+      {
+        "condition": "gaussian_blur_sigma1.5",
+        "f1": 0.8974
+      },
+      {
+        "condition": "jpeg_quality60",
+        "f1": 0.6897
+      }
+    ],
+    "held_out": {
+      "board_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "overall": {
+        "tp": 47,
+        "fp": 1,
+        "fn": 8,
+        "precision": 0.9792,
+        "recall": 0.8545,
+        "f1": 0.9126
+      },
+      "overall_type_aware": {
+        "tp": 45,
+        "fp": 3,
+        "fn": 10,
+        "precision": 0.9375,
+        "recall": 0.8182,
+        "f1": 0.8738
+      },
+      "per_type": {
+        "open": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9091,
+          "recall": 0.9091,
+          "f1": 0.9091
+        },
+        "short": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "mousebite": {
+          "tp": 6,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.8571,
+          "recall": 0.6,
+          "f1": 0.7059
+        },
+        "spur": {
+          "tp": 8,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8889,
+          "recall": 1.0,
+          "f1": 0.9412
+        },
+        "spurious_copper": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "pin_hole": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333
+        }
+      },
+      "board_accuracy": 1.0
+    }
+  },
+  "arduino_uno_tuning": {
+    "train_board_ids": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "held_out_board_ids": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "baseline_params": {
+      "edge_tolerance_px": 1,
+      "open_kernel": 3,
+      "min_area_px": 12,
+      "window_pad": 12
+    },
+    "baseline_train_f1_type_aware": 0.892,
+    "best_params": {
+      "edge_tolerance_px": 0,
+      "open_kernel": 3,
+      "min_area_px": 12,
+      "window_pad": 12
+    },
+    "best_train_f1_type_aware": 0.908,
+    "held_out": {
+      "overall": {
+        "tp": 49,
+        "fp": 9,
+        "fn": 6,
+        "precision": 0.8448,
+        "recall": 0.8909,
+        "f1": 0.8673
+      },
+      "overall_type_aware": {
+        "tp": 47,
+        "fp": 11,
+        "fn": 8,
+        "precision": 0.8103,
+        "recall": 0.8545,
+        "f1": 0.8319
+      },
+      "per_type": {
+        "open": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9091,
+          "recall": 0.9091,
+          "f1": 0.9091
+        },
+        "short": {
+          "tp": 7,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.7778,
+          "recall": 0.875,
+          "f1": 0.8235
+        },
+        "mousebite": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7778
+        },
+        "spur": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.5333,
+          "recall": 1.0,
+          "f1": 0.6957
+        },
+        "spurious_copper": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "pin_hole": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333
+        }
+      },
+      "confusion_labels": [
+        "open",
+        "short",
+        "mousebite",
+        "spur",
+        "spurious_copper",
+        "pin_hole"
+      ],
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ],
+      "board_accuracy": 1.0,
+      "product_match_accuracy": 1.0,
+      "avg_time_ms": 3662.77,
+      "num_boards": 10
+    },
+    "generated_at": "2026-10-11T18:23:01.522847+00:00"
+  },
+  "labels": {
+    "overall": {
+      "tp": 19,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "overall_type_aware": {
+      "tp": 19,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "per_type": {
+      "missing_text": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "scratch": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "torn_corner": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "faded_print": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "smudge": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "stain": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_labels": [
+      "missing_text",
+      "scratch",
+      "torn_corner",
+      "faded_print",
+      "smudge",
+      "stain"
+    ],
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "board_accuracy": 1.0,
+    "product_match_accuracy": 1.0,
+    "avg_time_ms": 807.37,
+    "num_boards": 20,
+    "per_product": {
+      "herbal_tea": {
+        "overall": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "overall_type_aware": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_type": {
+          "missing_text": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "scratch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "torn_corner": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "faded_print": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "smudge": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "stain": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "confusion_labels": [
+          "missing_text",
+          "scratch",
+          "torn_corner",
+          "faded_print",
+          "smudge",
+          "stain"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "board_accuracy": 1.0,
+        "product_match_accuracy": 1.0,
+        "avg_time_ms": 796.96,
+        "num_boards": 10
+      },
+      "organic_honey": {
+        "overall": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "overall_type_aware": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_type": {
+          "missing_text": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "scratch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "torn_corner": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "faded_print": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "smudge": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "stain": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "confusion_labels": [
+          "missing_text",
+          "scratch",
+          "torn_corner",
+          "faded_print",
+          "smudge",
+          "stain"
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "board_accuracy": 1.0,
+        "product_match_accuracy": 1.0,
+        "avg_time_ms": 817.78,
+        "num_boards": 10
+      }
+    },
+    "generated_at": "2026-10-13T16:47:16.451799+00:00",
+    "held_out": {
+      "overall": {
+        "tp": 24,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1": 0.9796
+      },
+      "overall_type_aware": {
+        "tp": 24,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1": 0.9796
+      },
+      "per_type": {
+        "missing_text": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "scratch": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571
+        },
+        "torn_corner": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "faded_print": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "smudge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "stain": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion_labels": [
+        "missing_text",
+        "scratch",
+        "torn_corner",
+        "faded_print",
+        "smudge",
+        "stain"
+      ],
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "board_accuracy": 1.0,
+      "product_match_accuracy": 1.0,
+      "avg_time_ms": 732.69,
+      "num_boards": 20,
+      "per_product": {
+        "herbal_tea": {
+          "overall": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9167,
+            "recall": 1.0,
+            "f1": 0.9565
+          },
+          "overall_type_aware": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9167,
+            "recall": 1.0,
+            "f1": 0.9565
+          },
+          "per_type": {
+            "missing_text": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "scratch": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            "torn_corner": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "faded_print": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "smudge": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "stain": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_labels": [
+            "missing_text",
+            "scratch",
+            "torn_corner",
+            "faded_print",
+            "smudge",
+            "stain"
+          ],
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "board_accuracy": 1.0,
+          "product_match_accuracy": 1.0,
+          "avg_time_ms": 733.97,
+          "num_boards": 10
+        },
+        "organic_honey": {
+          "overall": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overall_type_aware": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_type": {
+            "missing_text": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "scratch": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "torn_corner": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "faded_print": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "smudge": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "stain": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_labels": [
+            "missing_text",
+            "scratch",
+            "torn_corner",
+            "faded_print",
+            "smudge",
+            "stain"
+          ],
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "board_accuracy": 1.0,
+          "product_match_accuracy": 1.0,
+          "avg_time_ms": 731.4,
+          "num_boards": 10
+        }
+      }
+    },
+    "unseen": {
+      "overall": {
+        "tp": 39,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "overall_type_aware": {
+        "tp": 39,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "per_type": {
+        "missing_text": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "scratch": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "torn_corner": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "faded_print": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "smudge": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "stain": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion_labels": [
+        "missing_text",
+        "scratch",
+        "torn_corner",
+        "faded_print",
+        "smudge",
+        "stain"
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ],
+      "board_accuracy": 1.0,
+      "product_match_accuracy": 1.0,
+      "avg_time_ms": 845.89,
+      "num_boards": 40,
+      "per_product": {
+        "herbal_tea": {
+          "overall": {
+            "tp": 21,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overall_type_aware": {
+            "tp": 21,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_type": {
+            "missing_text": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "scratch": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "torn_corner": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "faded_print": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "smudge": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "stain": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_labels": [
+            "missing_text",
+            "scratch",
+            "torn_corner",
+            "faded_print",
+            "smudge",
+            "stain"
+          ],
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "board_accuracy": 1.0,
+          "product_match_accuracy": 1.0,
+          "avg_time_ms": 802.11,
+          "num_boards": 20
+        },
+        "organic_honey": {
+          "overall": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overall_type_aware": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_type": {
+            "missing_text": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "scratch": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "torn_corner": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "faded_print": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "smudge": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "stain": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_labels": [
+            "missing_text",
+            "scratch",
+            "torn_corner",
+            "faded_print",
+            "smudge",
+            "stain"
+          ],
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "board_accuracy": 1.0,
+          "product_match_accuracy": 1.0,
+          "avg_time_ms": 889.66,
+          "num_boards": 20
+        }
+      }
+    }
+  },
+  "labels_tuning": {
+    "tune_image_ids": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "held_out_image_ids": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "baseline_params": {
+      "k_grad": 0.45,
+      "light_tol": 12.0,
+      "ab_tol": 9.0
+    },
+    "baseline_train_f1_type_aware": 1.0,
+    "best_params": {
+      "k_grad": 0.35,
+      "light_tol": 9.0,
+      "ab_tol": 7.0
+    },
+    "best_train_f1_type_aware": 1.0,
+    "grid_history": [
+      {
+        "k_grad": 0.35,
+        "light_tol": 9.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.35,
+        "light_tol": 9.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.35,
+        "light_tol": 9.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.35,
+        "light_tol": 12.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.35,
+        "light_tol": 12.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.35,
+        "light_tol": 12.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.35,
+        "light_tol": 15.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.35,
+        "light_tol": 15.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.35,
+        "light_tol": 15.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 9.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 9.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 9.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 12.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 12.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 12.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 15.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 15.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.45,
+        "light_tol": 15.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 9.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 9.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 9.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 12.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 12.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 12.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 15.0,
+        "ab_tol": 7.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 15.0,
+        "ab_tol": 9.0,
+        "f1_type_aware": 1.0
+      },
+      {
+        "k_grad": 0.55,
+        "light_tol": 15.0,
+        "ab_tol": 11.0,
+        "f1_type_aware": 1.0
+      }
+    ],
+    "held_out": {
+      "overall": {
+        "tp": 24,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "overall_type_aware": {
+        "tp": 24,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "per_type": {
+        "missing_text": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "scratch": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "torn_corner": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "faded_print": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "smudge": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "stain": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion_labels": [
+        "missing_text",
+        "scratch",
+        "torn_corner",
+        "faded_print",
+        "smudge",
+        "stain"
+      ],
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "board_accuracy": 1.0,
+      "product_match_accuracy": 1.0,
+      "avg_time_ms": 900.78,
+      "num_boards": 20,
+      "per_product": {
+        "herbal_tea": {
+          "overall": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overall_type_aware": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_type": {
+            "missing_text": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "scratch": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "torn_corner": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "faded_print": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "smudge": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "stain": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_labels": [
+            "missing_text",
+            "scratch",
+            "torn_corner",
+            "faded_print",
+            "smudge",
+            "stain"
+          ],
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "board_accuracy": 1.0,
+          "product_match_accuracy": 1.0,
+          "avg_time_ms": 828.26,
+          "num_boards": 10
+        },
+        "organic_honey": {
+          "overall": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overall_type_aware": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_type": {
+            "missing_text": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "scratch": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "torn_corner": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "faded_print": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "smudge": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "stain": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_labels": [
+            "missing_text",
+            "scratch",
+            "torn_corner",
+            "faded_print",
+            "smudge",
+            "stain"
+          ],
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "board_accuracy": 1.0,
+          "product_match_accuracy": 1.0,
+          "avg_time_ms": 973.29,
+          "num_boards": 10
+        }
+      }
+    },
+    "generated_at": "2026-10-13T08:48:58.483700+00:00"
+  },
+  "labels_tuning_classify": {
+    "baseline_train_f1_type_aware": 0.5,
+    "best_train_f1_type_aware": 0.5,
+    "best_params": {
+      "corner_distance_px": 40,
+      "table_colour_tol": 18,
+      "text_line_coverage_missing": 0.6,
+      "scratch_aspect_ratio": 3.0,
+      "scratch_max_width_px": 18,
+      "stain_ab_shift": 6
+    },
+    "grid_history_count": 243,
+    "held_out": {
+      "overall": {
+        "tp": 13,
+        "fp": 4,
+        "fn": 11,
+        "precision": 0.7647,
+        "recall": 0.5417,
+        "f1": 0.6341
+      },
+      "overall_type_aware": {
+        "tp": 7,
+        "fp": 10,
+        "fn": 17,
+        "precision": 0.4118,
+        "recall": 0.2917,
+        "f1": 0.3415
+      },
+      "per_type": {
+        "missing_text": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scratch": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "torn_corner": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "faded_print": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "smudge": {
+          "tp": 4,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667
+        },
+        "stain": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75
+        }
+      },
+      "confusion_labels": [
+        "missing_text",
+        "scratch",
+        "torn_corner",
+        "faded_print",
+        "smudge",
+        "stain"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "board_accuracy": 0.75,
+      "product_match_accuracy": 1.0,
+      "avg_time_ms": 331.81,
+      "num_boards": 20,
+      "per_product": {
+        "herbal_tea": {
+          "overall": {
+            "tp": 6,
+            "fp": 2,
+            "fn": 5,
+            "precision": 0.75,
+            "recall": 0.5455,
+            "f1": 0.6316
+          },
+          "overall_type_aware": {
+            "tp": 3,
+            "fp": 5,
+            "fn": 8,
+            "precision": 0.375,
+            "recall": 0.2727,
+            "f1": 0.3158
+          },
+          "per_type": {
+            "missing_text": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "scratch": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "torn_corner": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "faded_print": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "smudge": {
+              "tp": 2,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.4,
+              "recall": 1.0,
+              "f1": 0.5714
+            },
+            "stain": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_labels": [
+            "missing_text",
+            "scratch",
+            "torn_corner",
+            "faded_print",
+            "smudge",
+            "stain"
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "board_accuracy": 0.9,
+          "product_match_accuracy": 1.0,
+          "avg_time_ms": 340.5,
+          "num_boards": 10
+        },
+        "organic_honey": {
+          "overall": {
+            "tp": 7,
+            "fp": 2,
+            "fn": 6,
+            "precision": 0.7778,
+            "recall": 0.5385,
+            "f1": 0.6364
+          },
+          "overall_type_aware": {
+            "tp": 4,
+            "fp": 5,
+            "fn": 9,
+            "precision": 0.4444,
+            "recall": 0.3077,
+            "f1": 0.3636
+          },
+          "per_type": {
+            "missing_text": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "scratch": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "torn_corner": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "faded_print": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 3,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "smudge": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.6667,
+              "recall": 1.0,
+              "f1": 0.8
+            },
+            "stain": {
+              "tp": 2,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            }
+          },
+          "confusion_labels": [
+            "missing_text",
+            "scratch",
+            "torn_corner",
+            "faded_print",
+            "smudge",
+            "stain"
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "board_accuracy": 0.6,
+          "product_match_accuracy": 1.0,
+          "avg_time_ms": 323.13,
+          "num_boards": 10
+        }
+      }
+    },
+    "generated_at": "2026-10-13T06:01:12.579495+00:00"
+  },
+  "objects": {
+    "per_product": {
+      "bottle": {
+        "evaluation": {
+          "image_auroc": 1.0,
+          "image_precision": 1.0,
+          "image_recall": 0.9688,
+          "image_f1": 0.9841,
+          "image_accuracy": 0.9762,
+          "confusion": {
+            "tp": 31,
+            "fp": 0,
+            "fn": 1,
+            "tn": 10
+          },
+          "region_hit_rate": 0.9091,
+          "gt_regions_total": 33,
+          "gt_regions_hit": 30,
+          "false_alarms_per_good_image": 0.0,
+          "type_accuracy": 0.5667,
+          "type_confusion": {
+            "broken_large->broken_large": 9,
+            "broken_large->broken_small": 1,
+            "broken_small->broken_large": 7,
+            "broken_small->broken_small": 4,
+            "contamination->broken_small": 1,
+            "contamination->broken_large": 4,
+            "contamination->contamination": 4
+          },
+          "anomaly_fallback_rate": 0.0,
+          "avg_time_ms": 160.16,
+          "n_images": 42,
+          "pixel_auroc": 0.9815
+        },
+        "full_test_set_image_auroc": 1.0,
+        "n_full_test_set": 83
+      },
+      "metal_nut": {
+        "evaluation": {
+          "image_auroc": 1.0,
+          "image_precision": 0.9796,
+          "image_recall": 1.0,
+          "image_f1": 0.9897,
+          "image_accuracy": 0.9831,
+          "confusion": {
+            "tp": 48,
+            "fp": 1,
+            "fn": 0,
+            "tn": 10
+          },
+          "region_hit_rate": 0.7826,
+          "gt_regions_total": 69,
+          "gt_regions_hit": 54,
+          "false_alarms_per_good_image": 0.0909,
+          "type_accuracy": 0.8148,
+          "type_confusion": {
+            "bent->bent": 9,
+            "bent->scratch": 4,
+            "bent->anomaly": 1,
+            "color->anomaly": 2,
+            "color->color": 7,
+            "color->scratch": 2,
+            "flip->flip": 12,
+            "scratch->scratch": 16,
+            "scratch->bent": 1
+          },
+          "anomaly_fallback_rate": 0.0556,
+          "avg_time_ms": 148.56,
+          "n_images": 59,
+          "pixel_auroc": 0.9806
+        },
+        "full_test_set_image_auroc": 0.999,
+        "n_full_test_set": 115
+      }
+    },
+    "generated_from": "grade_objects.py",
+    "generated_at": "2026-10-13T16:24:37.906774+00:00"
+  }
+}

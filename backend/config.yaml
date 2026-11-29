@@ -1,0 +1,101 @@
+reference:
+  tile_size: 640
+  tile_overlap: 64
+  match:
+    downscale: 0.5
+    ratio_test: 0.75
+    min_inliers: 40
+  compare:
+    edge_tolerance_px: 1
+    open_kernel: 3
+    min_area_px: 12
+    box_pad_px: 4
+  classify:
+    window_pad: 12
+  merge_iou: 0.2
+labels:
+  blur_sigma: 2.0
+  k_grad: 0.35
+  light_tol: 9.0
+  ab_tol: 7.0
+  valid_erode_px: 9
+  roi_dilate_px: 7
+  min_area_px: 25
+  group_px: 9
+  min_region_px: 60
+  extra_min_dl: 20.0
+  merge_iou: 0.2
+  ecc:
+    blur_sigma: 1.5
+    max_iterations: 60
+    eps: 1.0e-05
+  reference:
+    chroma_threshold: 6.0
+    bright_l_threshold: 215.0
+    mask_close_px: 15
+    edge_band_px: 9
+    ink_l_drop: 40.0
+    line_dilate_w: 25
+    line_dilate_h: 5
+    line_min_width: 60
+    line_min_height: 12
+    line_max_height: 60
+  scratch:
+    sc_l: 6.0
+    sc_c: 4.0
+    votes: 35
+    min_length: 70.0
+    max_gap: 25.0
+    min_support: 0.45
+    wide_blob_frac: 0.6
+    box_pad_px: 3
+  classify:
+    corner_margin_px: 12.0
+    torn_corner_chroma_max: 8.0
+    missing_text_resid: 0.12
+    stain_ab_threshold: 12.0
+    scratch_min_length: 70.0
+    scratch_fill_max: 0.35
+    scratch_aspect_min: 4.0
+  box_pad_px: 0
+anomaly:
+  threshold: 0.5
+  heatmap_colormap: jet
+  min_area_px: 20
+torch_threads:
+  # Native CPU-thread contention has caused intermittent segfaults on this
+  # machine under memory pressure (see app/core/anomaly/features.py). The
+  # live API favours lower latency per request; eval/calibration/training
+  # scripts favour maximum reliability over a long batch run.
+  api: 2
+  eval: 1
+objects:
+  # PatchCore, fixed settings (see app/core/anomaly/) — no grid search.
+  image_size: 256            # resize full image, no centre crop
+  backbone: resnet18
+  feature_layers: [layer2, layer3]
+  pool_kernel: 3             # 3x3 neighbourhood average pooling per layer
+  coreset_fraction: 0.02     # greedy coreset: keep 2% of patches
+  projection_dim: 128        # random projection dim used for coreset selection only
+  knn_k: 1                   # nearest-neighbour distance for the anomaly score
+  blur_sigma: 4.0            # Gaussian blur on the upsampled anomaly map
+  min_area_px: 20
+  identify:
+    # Calibrated on the calibration half + a few PCB/label images: own-product
+    # similarity is 0.985-0.997, the worst negative (cross-product/label/pcb)
+    # tops out at 0.94 — 0.95 sits cleanly in between.
+    similarity_threshold: 0.95   # cosine similarity to a product's mean good embedding
+  type_knn:
+    k: 3
+    min_agreement: 2         # fewer than this many of the k neighbours agreeing -> "anomaly"
+  severity:
+    broken_large: critical
+    broken_small: major
+    contamination: major
+    bent: critical
+    flip: critical
+    color: minor
+    scratch: minor
+    anomaly: major
+verdict:
+  reject_if_any_defect: true

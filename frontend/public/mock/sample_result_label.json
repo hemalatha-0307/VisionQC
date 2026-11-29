@@ -1,0 +1,75 @@
+{
+  "id": "7c2d9e40-1a3f-4b5c-8d6e-2f7a9b0c1d02",
+  "created_at": "2026-10-11T11:05:00Z",
+  "lot_id": "lot_2026-10-11_label_01",
+  "status": "REJECT",
+  "message": null,
+  "product": {
+    "id": "herbal_tea_label",
+    "name": "Herbal Tea Label",
+    "line": "label",
+    "mode": "reference",
+    "match_inliers": 96,
+    "match_confidence": 0.88
+  },
+  "anomaly": null,
+  "image_size": { "width": 720, "height": 500 },
+  "timings_ms": {
+    "preprocess": 18.4,
+    "match": 52.3,
+    "align": 14.1,
+    "compare": 22.9,
+    "classify": 9.6,
+    "total": 117.3
+  },
+  "defects": [
+    {
+      "id": 1,
+      "type": "missing_text",
+      "type_id": 10,
+      "severity": "critical",
+      "box": [202, 151, 316, 191],
+      "box_ref": [200, 149, 314, 189],
+      "center_mm": [21.6, 14.2],
+      "area_mm2": 1.9,
+      "confidence": 0.91,
+      "copper": "missing",
+      "review": "pending"
+    },
+    {
+      "id": 2,
+      "type": "stain",
+      "type_id": 15,
+      "severity": "major",
+      "box": [420, 300, 462, 336],
+      "box_ref": [418, 298, 460, 334],
+      "center_mm": [36.8, 26.4],
+      "area_mm2": 0.6,
+      "confidence": 0.79,
+      "copper": "extra",
+      "review": "pending"
+    }
+  ],
+  "summary": {
+    "total": 2,
+    "by_type": {
+      "missing_text": 1,
+      "stain": 1
+    },
+    "by_severity": {
+      "critical": 1,
+      "major": 1
+    }
+  },
+  "images": {
+    "original": "/media/sample_label/original.jpg",
+    "annotated": "/media/sample_label/annotated.jpg",
+    "copper_map": "/media/sample_label/reference.png",
+    "aligned": "/media/sample_label/aligned.jpg",
+    "analysis": "/media/sample_label/analysis.png",
+    "crops": {
+      "1": { "reference": "/media/sample_label/crops/1_ref.png", "test": "/media/sample_label/crops/1_test.png" },
+      "2": { "reference": "/media/sample_label/crops/2_ref.png", "test": "/media/sample_label/crops/2_test.png" }
+    }
+  }
+}

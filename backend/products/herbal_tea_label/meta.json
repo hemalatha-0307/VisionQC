@@ -1,0 +1,10 @@
+{
+  "id": "herbal_tea_label",
+  "name": "Herbal Tea Label",
+  "line": "label",
+  "mode": "reference",
+  "px_per_mm": 12,
+  "defect_types": ["missing_text", "scratch", "torn_corner", "faded_print", "smudge", "stain"],
+  "thresholds": {},
+  "reference": "reference.png"
+}

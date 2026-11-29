@@ -1,0 +1,46 @@
+[
+  {
+    "inspection_id": "4b1b5b2a-6e0a-4f2a-9a3b-8e2e9f6c1a01",
+    "defect_id": 1,
+    "product": "arduino_uno_pcb",
+    "created_at": "2026-10-11T10:30:00Z",
+    "type": "open",
+    "severity": "critical",
+    "confidence": 0.93,
+    "review": "pending",
+    "crop": { "reference": "/media/sample_pcb/crops/1_ref.png", "test": "/media/sample_pcb/crops/1_test.png" }
+  },
+  {
+    "inspection_id": "4b1b5b2a-6e0a-4f2a-9a3b-8e2e9f6c1a01",
+    "defect_id": 3,
+    "product": "arduino_uno_pcb",
+    "created_at": "2026-10-11T10:30:00Z",
+    "type": "mousebite",
+    "severity": "minor",
+    "confidence": 0.81,
+    "review": "pending",
+    "crop": { "reference": "/media/sample_pcb/crops/3_ref.png", "test": "/media/sample_pcb/crops/3_test.png" }
+  },
+  {
+    "inspection_id": "7c2d9e40-1a3f-4b5c-8d6e-2f7a9b0c1d02",
+    "defect_id": 1,
+    "product": "herbal_tea_label",
+    "created_at": "2026-10-11T11:05:00Z",
+    "type": "missing_text",
+    "severity": "critical",
+    "confidence": 0.91,
+    "review": "pending",
+    "crop": { "reference": "/media/sample_label/crops/1_ref.png", "test": "/media/sample_label/crops/1_test.png" }
+  },
+  {
+    "inspection_id": "9f1e3a60-5b7c-4d9e-a1f2-3c4d5e6f7a03",
+    "defect_id": 1,
+    "product": "metal_nut",
+    "created_at": "2026-10-11T11:40:00Z",
+    "type": "bent",
+    "severity": "critical",
+    "confidence": 0.95,
+    "review": "pending",
+    "crop": { "reference": "/media/sample_object/crops/1_ref.png", "test": "/media/sample_object/crops/1_test.png" }
+  }
+]

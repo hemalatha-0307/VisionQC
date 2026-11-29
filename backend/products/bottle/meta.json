@@ -1,0 +1,9 @@
+{
+  "id": "bottle",
+  "name": "Bottle – surface anomaly",
+  "line": "object",
+  "mode": "anomaly",
+  "defect_types": ["broken_large", "broken_small", "contamination", "anomaly"],
+  "thresholds": {},
+  "model": "memory_bank.npy"
+}

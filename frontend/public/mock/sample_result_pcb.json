@@ -1,0 +1,136 @@
+{
+  "id": "4b1b5b2a-6e0a-4f2a-9a3b-8e2e9f6c1a01",
+  "created_at": "2026-10-11T10:30:00Z",
+  "lot_id": "lot_2026-10-11_pcb_01",
+  "status": "REJECT",
+  "message": null,
+  "product": {
+    "id": "arduino_uno_pcb",
+    "name": "Arduino Uno Rev3 – top copper",
+    "line": "pcb",
+    "mode": "reference",
+    "match_inliers": 182,
+    "match_confidence": 0.94
+  },
+  "anomaly": null,
+  "image_size": { "width": 2118, "height": 1661 },
+  "timings_ms": {
+    "preprocess": 42.1,
+    "match": 118.6,
+    "align": 35.2,
+    "compare": 60.4,
+    "classify": 21.7,
+    "total": 278.0
+  },
+  "defects": [
+    {
+      "id": 1,
+      "type": "open",
+      "type_id": 1,
+      "severity": "critical",
+      "box": [665, 328, 691, 355],
+      "box_ref": [663, 326, 689, 353],
+      "center_mm": [22.63, 11.35],
+      "area_mm2": 0.78,
+      "confidence": 0.93,
+      "copper": "missing",
+      "review": "pending"
+    },
+    {
+      "id": 2,
+      "type": "short",
+      "type_id": 2,
+      "severity": "critical",
+      "box": [812, 540, 845, 568],
+      "box_ref": [810, 538, 843, 566],
+      "center_mm": [27.62, 18.47],
+      "area_mm2": 1.02,
+      "confidence": 0.89,
+      "copper": "extra",
+      "review": "pending"
+    },
+    {
+      "id": 3,
+      "type": "mousebite",
+      "type_id": 3,
+      "severity": "minor",
+      "box": [1201, 455, 1225, 480],
+      "box_ref": [1199, 453, 1223, 478],
+      "center_mm": [40.43, 15.6],
+      "area_mm2": 0.45,
+      "confidence": 0.81,
+      "copper": "missing",
+      "review": "pending"
+    },
+    {
+      "id": 4,
+      "type": "spur",
+      "type_id": 4,
+      "severity": "major",
+      "box": [930, 980, 958, 1008],
+      "box_ref": [928, 978, 956, 1006],
+      "center_mm": [31.47, 33.23],
+      "area_mm2": 0.62,
+      "confidence": 0.85,
+      "copper": "extra",
+      "review": "pending"
+    },
+    {
+      "id": 5,
+      "type": "spurious_copper",
+      "type_id": 5,
+      "severity": "major",
+      "box": [988, 726, 1013, 749],
+      "box_ref": [986, 724, 1011, 747],
+      "center_mm": [33.35, 24.6],
+      "area_mm2": 0.55,
+      "confidence": 0.88,
+      "copper": "extra",
+      "review": "pending"
+    },
+    {
+      "id": 6,
+      "type": "pin_hole",
+      "type_id": 6,
+      "severity": "minor",
+      "box": [1105, 259, 1123, 277],
+      "box_ref": [1103, 257, 1121, 275],
+      "center_mm": [37.4, 8.6],
+      "area_mm2": 0.3,
+      "confidence": 0.77,
+      "copper": "missing",
+      "review": "pending"
+    }
+  ],
+  "summary": {
+    "total": 6,
+    "by_type": {
+      "open": 1,
+      "short": 1,
+      "mousebite": 1,
+      "spur": 1,
+      "spurious_copper": 1,
+      "pin_hole": 1
+    },
+    "by_severity": {
+      "critical": 2,
+      "major": 2,
+      "minor": 2
+    }
+  },
+  "images": {
+    "original": "/media/sample_pcb/original.jpg",
+    "annotated": "/media/sample_pcb/annotated.jpg",
+    "copper_map": "/media/sample_pcb/copper_map.png",
+    "aligned": "/media/sample_pcb/aligned.jpg",
+    "analysis": "/media/sample_pcb/difference.png",
+    "crops": {
+      "1": { "reference": "/media/sample_pcb/crops/1_ref.png", "test": "/media/sample_pcb/crops/1_test.png" },
+      "2": { "reference": "/media/sample_pcb/crops/2_ref.png", "test": "/media/sample_pcb/crops/2_test.png" },
+      "3": { "reference": "/media/sample_pcb/crops/3_ref.png", "test": "/media/sample_pcb/crops/3_test.png" },
+      "4": { "reference": "/media/sample_pcb/crops/4_ref.png", "test": "/media/sample_pcb/crops/4_test.png" },
+      "5": { "reference": "/media/sample_pcb/crops/5_ref.png", "test": "/media/sample_pcb/crops/5_test.png" },
+      "6": { "reference": "/media/sample_pcb/crops/6_ref.png", "test": "/media/sample_pcb/crops/6_test.png" }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "arduino_uno_pcb",
+  "name": "Arduino Uno Rev3 – top copper",
+  "line": "pcb",
+  "mode": "reference",
+  "px_per_mm": 30,
+  "width_px": 2118,
+  "height_px": 1661,
+  "source": "KiCad design file",
+  "defect_types": ["open", "short", "mousebite", "spur", "spurious_copper", "pin_hole"],
+  "thresholds": {
+    "min_inliers": 40,
+    "min_area_px": 12
+  },
+  "reference": "reference.png"
+}

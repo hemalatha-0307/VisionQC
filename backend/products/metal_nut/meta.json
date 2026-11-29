@@ -1,0 +1,9 @@
+{
+  "id": "metal_nut",
+  "name": "Metal Nut – surface anomaly",
+  "line": "object",
+  "mode": "anomaly",
+  "defect_types": ["bent", "flip", "color", "scratch", "anomaly"],
+  "thresholds": {},
+  "model": "memory_bank.npy"
+}

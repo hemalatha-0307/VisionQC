@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+opencv-contrib-python
+numpy
+scikit-image
+scikit-learn
+pydantic>=2
+pyyaml
+python-multipart
+sqlmodel
+matplotlib
+pytest
+httpx
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
