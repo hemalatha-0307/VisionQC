@@ -1,0 +1,2 @@
+108 203 420 240 missing_text
+339 91 479 134 faded_print

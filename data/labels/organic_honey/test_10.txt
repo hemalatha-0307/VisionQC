@@ -1,0 +1,2 @@
+104 251 257 293 scratch
+48 61 109 123 torn_corner

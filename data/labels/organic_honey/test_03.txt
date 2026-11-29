@@ -1,0 +1,2 @@
+97 244 287 281 missing_text
+562 401 645 484 torn_corner

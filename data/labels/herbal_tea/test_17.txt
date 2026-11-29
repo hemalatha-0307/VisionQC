@@ -1,0 +1,2 @@
+621 53 686 118 torn_corner
+225 124 454 168 missing_text

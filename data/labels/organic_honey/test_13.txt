@@ -1,0 +1,2 @@
+46 45 119 117 torn_corner
+86 291 384 322 missing_text
